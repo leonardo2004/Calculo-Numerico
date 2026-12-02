@@ -1,0 +1,16 @@
+# LaTeX
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.listing
+*.toc
+*.fls
+*.fdb_latexmk
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# Sistema
+.DS_Store
