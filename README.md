@@ -7,6 +7,7 @@ Cada pasta contém um notebook Jupyter/Google Colab, com a resolução, o códig
 
 | # | Pasta | Tema | Notebook |
 |---|-------|------|----------|
+| 00 | [00-Literatura-Matematica](00-Literatura-Matematica) | Análise de *O Homem que Calculava* (Malba Tahan) | [README](00-Literatura-Matematica/README.md) |
 | 01 | [01-Erros-Numericos](01-Erros-Numericos) | Arredondamento, truncamento e propagação de erros (vazão de Poiseuille, nanocateter) | [notebook](01-Erros-Numericos/Atividade01_CalcNumerico.ipynb) |
 | 02 | [02-Estabilidade-Difusao](02-Estabilidade-Difusao) | Estabilidade de método explícito, difusão de velocidade e overflow | [notebook](02-Estabilidade-Difusao/Atividade02_CalcNumerico.ipynb) |
 | 03 | [03-Zeros-de-Funcoes](03-Zeros-de-Funcoes) | Bisseção, Newton e Secante | [notebook](03-Zeros-de-Funcoes/Atividade03_CalcNumerico.ipynb) |
