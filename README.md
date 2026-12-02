@@ -28,11 +28,8 @@ jupyter notebook
 
 A atividade 01 também usa o [Manim](https://www.manim.community/) (opcional, só para a animação extra) e a 03 usa `ipywidgets`.
 
-## Autores
+## Autor
 
-- Leonardo Tomasela Leal – RA 170291
-- Giovanna Maria de Siqueira Junqueira – RA 185218
-- Guilherme Miguel Spyrides Leite Ferro – RA 176466
-- Lucas Daniel Andrade do Prado – RA 168970
+Leonardo Tomasela Leal – RA 170291
 
-A autoria de cada atividade está no README da respectiva pasta.
+Os demais integrantes de cada atividade estão listados no README da respectiva pasta.
